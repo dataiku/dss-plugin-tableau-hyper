@@ -1,6 +1,6 @@
 {
   "id": "tableau-hyper-export",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "meta": {
     "label": "Tableau Hyper format",
     "description": "Export datasets to Tableau .hyper format. ⚠️ Starting from 1.0.0, DSS geometry columns are now exported as Geography.",
@@ -16,6 +16,13 @@
     ]
   },
   "params": [
+    {
+      "name": "temporary_directory",
+      "label": "Temporary directory",
+      "description": "Temporary directory for Hyper imports and Python uploads to Tableau Server. Use an existing, writable absolute path. Leave empty for default locations. Does not apply to Java exporters.",
+      "type": "STRING",
+      "mandatory": false
+    },
     {
       "name": "export_geometry_as_string",
       "label": "Export DSS geometries as string",
