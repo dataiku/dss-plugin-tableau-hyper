@@ -19,7 +19,7 @@
     {
       "name": "temporary_directory",
       "label": "Temporary directory",
-      "description": "Temporary directory for Hyper imports and Python uploads to Tableau Server. Use an existing, writable absolute path. Leave empty for default locations. Does not apply to Java exporters.",
+      "description": "Temporary directory for Hyper imports and Python uploads to Tableau Server. Use an existing, writable absolute path accessible to the Python process (inside the container for containerized execution). Leave empty for default locations. Does not apply to Java exporters.",
       "type": "STRING",
       "mandatory": false
     },
