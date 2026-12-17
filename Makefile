@@ -40,7 +40,7 @@ plugin: $(HYPERD_TARGET_BINARY) build
 	
 	@echo "[SUCCESS] Archiving plugin to dist/ folder: Done!"
 
-unit-tests: java-unit-tests python-unit-tests
+unit-tests: python-unit-tests java-unit-tests
 	@echo "[SUCCESS] All unit tests completed!"
 
 java-unit-tests:
